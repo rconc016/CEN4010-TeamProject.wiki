@@ -20,4 +20,4 @@
 
 ## Firebase
 - [https://angular-templates.io/tutorials/about/firebase-authentication-with-angular](https://angular-templates.io/tutorials/about/firebase-authentication-with-angular)
-- [https://github.com/ziyasal/FireSharp/](https://github.com/ziyasal/FireSharp/)
+- [https://firebase.google.com/docs/firestore/quickstart](https://firebase.google.com/docs/firestore/quickstart)
