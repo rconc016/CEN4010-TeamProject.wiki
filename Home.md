@@ -1,4 +1,5 @@
 # Welcome to the CEN4010-TeamProject wiki!
 
 ## Pages
-- [Tutorials](https://github.com/rconc016/CEN4010-TeamProject/wiki/Tutorials)
+- [How to Set Up .NET Core to Use Firebase](https://github.com/rconc016/CEN4010-TeamProject/wiki/How-to-Set-Up-.NET-Core-to-use-Firebase)
+- [Technology Tutorials](https://github.com/rconc016/CEN4010-TeamProject/wiki/Tutorials)
